@@ -1,0 +1,26 @@
+#http://localhost:8080/api/chat?message=What is your name and which model you are using?
+
+
+#http://localhost:8080/api/chat?message=how to rest my password?
+
+GET http://localhost:8080/api/trail
+
+#POST http://localhost:8080/api/trail-helper
+#Content-Type: application/json
+#
+#{
+#  "fullName": "Ibrahim",
+#  "age": "20",
+#  "hikingDate": "2025-11-15",
+#  "preferredTime": "09:00",
+#  "fitnessLevel": "GOOD",
+#  "difficultyPreference": "MODERATE",
+#  "trailType": "LOOP",
+#  "terrainType": "MIXED",
+#  "weatherTolerance": "COLD_SENSITIVE",
+#  "sceneryPreferences": ["LAKE_RIVER", "FOREST"],
+#  "groupSize": "TWO",
+#  "hikingWithChildren": false,
+#  "hikingWithPets": true
+#}
+

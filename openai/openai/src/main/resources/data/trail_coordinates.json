@@ -1,0 +1,2632 @@
+[
+  {
+    "altName": "Red Deer River",
+    "lat": "51.5522664",
+    "lon": "-112.8942530"
+  },
+  {
+    "altName": "Sundance",
+    "lat": "50.8977765",
+    "lon": "-114.0427229"
+  },
+  {
+    "altName": "Cascade Valley",
+    "lat": "49.3762768",
+    "lon": "-121.2822226"
+  },
+  {
+    "altName": "Bighorn Campground",
+    "lat": "51.7319929",
+    "lon": "-115.5359758"
+  },
+  {
+    "altName": "Mystic Lake",
+    "lat": "54.6399728",
+    "lon": "-101.9643285"
+  },
+  {
+    "altName": "Divide Creek",
+    "lat": "49.1814328",
+    "lon": "-117.3526581"
+  },
+  {
+    "altName": "Cascade Ponds",
+    "lat": "51.2129414",
+    "lon": "-115.5316134"
+  },
+  {
+    "altName": "Discovery",
+    "lat": "49.6608679",
+    "lon": "-112.7732153"
+  },
+  {
+    "altName": "Cascade Valley",
+    "lat": "49.3762768",
+    "lon": "-121.2822226"
+  },
+  {
+    "altName": "Middle Springs",
+    "lat": "51.1677056",
+    "lon": "-115.5809326"
+  },
+  {
+    "altName": "Pharaoh Creek",
+    "lat": "50.3110522",
+    "lon": "-116.5063698"
+  },
+  {
+    "altName": "Cutline",
+    "lat": "50.7701616",
+    "lon": "-114.5523337"
+  },
+  {
+    "altName": "Cascade Ponds",
+    "lat": "51.2129414",
+    "lon": "-115.5316134"
+  },
+  {
+    "altName": "Middle Spray River",
+    "lat": "50.9917787",
+    "lon": "-115.4562732"
+  },
+  {
+    "altName": "Stewart Canyon",
+    "lat": "51.2891901",
+    "lon": "-115.5093110"
+  },
+  {
+    "altName": "Sundance",
+    "lat": "50.8977765",
+    "lon": "-114.0427229"
+  },
+  {
+    "altName": "Marsh Loop",
+    "lat": "51.1726765",
+    "lon": "-115.5893024"
+  },
+  {
+    "altName": "Johnston Creek",
+    "lat": "51.3157869",
+    "lon": "-115.8497263"
+  },
+  {
+    "altName": "Banff Legacy Trail",
+    "lat": "51.1009409",
+    "lon": "-115.3614911"
+  },
+  {
+    "altName": "Upper Stoney",
+    "lat": "43.2137372",
+    "lon": "-79.7594020"
+  },
+  {
+    "altName": "Upper Stoney",
+    "lat": "43.2137372",
+    "lon": "-79.7594020"
+  },
+  {
+    "altName": "Pasture",
+    "lat": "45.5595981",
+    "lon": "-75.0329209"
+  },
+  {
+    "altName": "Banff",
+    "lat": "51.1750760",
+    "lon": "-115.5720773"
+  },
+  {
+    "altName": "Eohippus Lake",
+    "lat": "51.0535402",
+    "lon": "-115.8304075"
+  },
+  {
+    "altName": "Surprise Corner to Hoodoos",
+    "lat": "51.1771402",
+    "lon": "-115.5447347"
+  },
+  {
+    "altName": "Tower 1",
+    "lat": "49.2709645",
+    "lon": "-123.2615771"
+  },
+  {
+    "altName": "Forty Mile Summit",
+    "lat": "51.3429279",
+    "lon": "-115.7326280"
+  },
+  {
+    "altName": "Johnston Canyon",
+    "lat": "51.2536117",
+    "lon": "-115.8379548"
+  },
+  {
+    "altName": "Fatigue Creek",
+    "lat": "51.0727530",
+    "lon": "-115.6573383"
+  },
+  {
+    "altName": "Forty Mile Summit",
+    "lat": "51.3429279",
+    "lon": "-115.7326280"
+  },
+  {
+    "altName": "Discovery",
+    "lat": "49.6608679",
+    "lon": "-112.7732153"
+  },
+  {
+    "altName": "Allenby Pass",
+    "lat": "50.9636959",
+    "lon": "-115.5815371"
+  },
+  {
+    "altName": "Panther River",
+    "lat": "51.6343742",
+    "lon": "-115.5340159"
+  },
+  {
+    "altName": "Hoodoos Interpretive",
+    "lat": "51.1888787",
+    "lon": "-115.5224417"
+  },
+  {
+    "altName": "Ink Pots",
+    "lat": "51.2785717",
+    "lon": "-115.8235757"
+  },
+  {
+    "altName": "YMCA Camp",
+    "lat": "45.8543277",
+    "lon": "-74.1909996"
+  },
+  {
+    "altName": "Bourgeau Lake",
+    "lat": "51.1358992",
+    "lon": "-115.7902460"
+  },
+  {
+    "altName": "Johnston Creek",
+    "lat": "51.3157869",
+    "lon": "-115.8497263"
+  },
+  {
+    "altName": "Surprise Corner to Hoodoos",
+    "lat": "51.1771402",
+    "lon": "-115.5447347"
+  },
+  {
+    "altName": "Peyto Pit Road",
+    "lat": "51.1897556",
+    "lon": "-115.5053766"
+  },
+  {
+    "altName": "Discovery",
+    "lat": "49.6608679",
+    "lon": "-112.7732153"
+  },
+  {
+    "altName": "Edith Pass",
+    "lat": "51.1876606",
+    "lon": "-114.1704096"
+  },
+  {
+    "altName": "Marsh Boardwalk",
+    "lat": "44.4074165",
+    "lon": "-78.7717768"
+  },
+  {
+    "altName": "Spray River West",
+    "lat": "51.1609634",
+    "lon": "-115.5598832"
+  },
+  {
+    "altName": "Spray River East",
+    "lat": "51.1393011",
+    "lon": "-115.5382048"
+  },
+  {
+    "altName": "Redearth Creek",
+    "lat": "56.5363415",
+    "lon": "-115.2474946"
+  },
+  {
+    "altName": "Panther River",
+    "lat": "51.6343742",
+    "lon": "-115.5340159"
+  },
+  {
+    "altName": "Lake Minnewanka",
+    "lat": "51.2562171",
+    "lon": "-115.4609250"
+  },
+  {
+    "altName": "Healy Pass",
+    "lat": "51.0975720",
+    "lon": "-115.8651560"
+  },
+  {
+    "altName": "Red Deer River",
+    "lat": "51.5522664",
+    "lon": "-112.8942530"
+  },
+  {
+    "altName": "Red Deer River North",
+    "lat": "51.6569524",
+    "lon": "-115.2781418"
+  },
+  {
+    "altName": "Cascade Valley",
+    "lat": "49.3762768",
+    "lon": "-121.2822226"
+  },
+  {
+    "altName": "Marsh Boardwalk",
+    "lat": "44.4074165",
+    "lon": "-78.7717768"
+  },
+  {
+    "altName": "Indianhead Creek",
+    "lat": "50.5267505",
+    "lon": "-103.6467878"
+  },
+  {
+    "altName": "Cascade Ponds",
+    "lat": "51.2129414",
+    "lon": "-115.5316134"
+  },
+  {
+    "altName": "Lake Minnewanka",
+    "lat": "51.2562171",
+    "lon": "-115.4609250"
+  },
+  {
+    "altName": "Edith Pass",
+    "lat": "51.1876606",
+    "lon": "-114.1704096"
+  },
+  {
+    "altName": "Indianhead Creek",
+    "lat": "50.5267505",
+    "lon": "-103.6467878"
+  },
+  {
+    "altName": "Ink Pots",
+    "lat": "51.2785717",
+    "lon": "-115.8235757"
+  },
+  {
+    "altName": "Dormer River",
+    "lat": "51.5846372",
+    "lon": "-115.5471042"
+  },
+  {
+    "altName": "Middle Spray River",
+    "lat": "50.9917787",
+    "lon": "-115.4562732"
+  },
+  {
+    "altName": "Brewster Creek",
+    "lat": "50.9868405",
+    "lon": "-115.5493298"
+  },
+  {
+    "altName": "Banff Avenue",
+    "lat": "51.1727998",
+    "lon": "-115.5712056"
+  },
+  {
+    "altName": "Scalp Creek",
+    "lat": "50.0145787",
+    "lon": "-89.7358825"
+  },
+  {
+    "altName": "Lake Minnewanka",
+    "lat": "51.2562171",
+    "lon": "-115.4609250"
+  },
+  {
+    "altName": "Panther River",
+    "lat": "51.6343742",
+    "lon": "-115.5340159"
+  },
+  {
+    "altName": "Cascade Amphitheatre",
+    "lat": "51.2298772",
+    "lon": "-115.5845135"
+  },
+  {
+    "altName": "Twin Lakes",
+    "lat": "50.0918374",
+    "lon": "-123.0084215"
+  },
+  {
+    "altName": "Johnston Creek",
+    "lat": "51.3157869",
+    "lon": "-115.8497263"
+  },
+  {
+    "altName": "Citadel Pass",
+    "lat": "51.0193976",
+    "lon": "-115.7106467"
+  },
+  {
+    "altName": "Middle Springs",
+    "lat": "51.1677056",
+    "lon": "-115.5809326"
+  },
+  {
+    "altName": "Forty Mile Summit",
+    "lat": "51.3429279",
+    "lon": "-115.7326280"
+  },
+  {
+    "altName": "Waterslide",
+    "lat": "49.2865023",
+    "lon": "-123.1441033"
+  },
+  {
+    "altName": "Bryant Creek",
+    "lat": "52.5522565",
+    "lon": "-124.9835457"
+  },
+  {
+    "altName": "Egypt Lake",
+    "lat": "51.1004551",
+    "lon": "-115.9045102"
+  },
+  {
+    "altName": "Surprise Corner to Hoodoos",
+    "lat": "51.1771402",
+    "lon": "-115.5447347"
+  },
+  {
+    "altName": "Banff Avenue",
+    "lat": "51.1727998",
+    "lon": "-115.5712056"
+  },
+  {
+    "altName": "Spray River West",
+    "lat": "51.1609634",
+    "lon": "-115.5598832"
+  },
+  {
+    "altName": "Banff Avenue",
+    "lat": "51.1727998",
+    "lon": "-115.5712056"
+  },
+  {
+    "altName": "Two Jack Lakeside",
+    "lat": "51.2240753",
+    "lon": "-115.5011448"
+  },
+  {
+    "altName": "Discovery",
+    "lat": "49.6608679",
+    "lon": "-112.7732153"
+  },
+  {
+    "altName": "Banff Avenue",
+    "lat": "51.1727998",
+    "lon": "-115.5712056"
+  },
+  {
+    "altName": "Cascade Ponds",
+    "lat": "51.2129414",
+    "lon": "-115.5316134"
+  },
+  {
+    "altName": "Cascade Valley",
+    "lat": "49.3762768",
+    "lon": "-121.2822226"
+  },
+  {
+    "altName": "Shadow Lake",
+    "lat": "44.7159380",
+    "lon": "-78.7909366"
+  },
+  {
+    "altName": "Egypt Lake",
+    "lat": "51.1004551",
+    "lon": "-115.9045102"
+  },
+  {
+    "altName": "South River Trail",
+    "lat": "49.2350367",
+    "lon": "-122.6335727"
+  },
+  {
+    "altName": "Shale Pass",
+    "lat": "53.6110391",
+    "lon": "-119.7426096"
+  },
+  {
+    "altName": "Sulphur Mountain",
+    "lat": "51.1236232",
+    "lon": "-115.5550275"
+  },
+  {
+    "altName": "Brewster Creek",
+    "lat": "50.9868405",
+    "lon": "-115.5493298"
+  },
+  {
+    "altName": "Sundance",
+    "lat": "50.8977765",
+    "lon": "-114.0427229"
+  },
+  {
+    "altName": "Hoodoos Interpretive",
+    "lat": "51.1888787",
+    "lon": "-115.5224417"
+  },
+  {
+    "altName": "Johnston Creek",
+    "lat": "51.3157869",
+    "lon": "-115.8497263"
+  },
+  {
+    "altName": "Middle Springs",
+    "lat": "51.1677056",
+    "lon": "-115.5809326"
+  },
+  {
+    "altName": "Cave Avenue",
+    "lat": "51.1720136",
+    "lon": "-115.5718908"
+  },
+  {
+    "altName": "Banff",
+    "lat": "51.1750760",
+    "lon": "-115.5720773"
+  },
+  {
+    "altName": "Forty Mile Creek",
+    "lat": "51.2096312",
+    "lon": "-115.5936318"
+  },
+  {
+    "altName": "Egypt Lake",
+    "lat": "51.1004551",
+    "lon": "-115.9045102"
+  },
+  {
+    "altName": "Cascade Valley",
+    "lat": "49.3762768",
+    "lon": "-121.2822226"
+  },
+  {
+    "altName": "Forty Mile Summit",
+    "lat": "51.3429279",
+    "lon": "-115.7326280"
+  },
+  {
+    "altName": "Lake Minnewanka",
+    "lat": "51.2562171",
+    "lon": "-115.4609250"
+  },
+  {
+    "altName": "Brewster Creek",
+    "lat": "50.9868405",
+    "lon": "-115.5493298"
+  },
+  {
+    "altName": "Ink Pots",
+    "lat": "51.2785717",
+    "lon": "-115.8235757"
+  },
+  {
+    "altName": "Forty Mile Creek",
+    "lat": "51.2096312",
+    "lon": "-115.5936318"
+  },
+  {
+    "altName": "Healy Creek",
+    "lat": "50.5752758",
+    "lon": "-117.2226986"
+  },
+  {
+    "altName": "Sundance",
+    "lat": "50.8977765",
+    "lon": "-114.0427229"
+  },
+  {
+    "altName": "Spray Quarry",
+    "lat": "51.0764695",
+    "lon": "-115.3660482"
+  },
+  {
+    "altName": "Egypt Lake",
+    "lat": "51.1004551",
+    "lon": "-115.9045102"
+  },
+  {
+    "altName": "Peyto Pit Road",
+    "lat": "51.1897556",
+    "lon": "-115.5053766"
+  },
+  {
+    "altName": "Lake Minnewanka",
+    "lat": "51.2562171",
+    "lon": "-115.4609250"
+  },
+  {
+    "altName": "Healy Pass",
+    "lat": "51.0975720",
+    "lon": "-115.8651560"
+  },
+  {
+    "altName": "Whistling Valley",
+    "lat": "51.1094935",
+    "lon": "-115.9267027"
+  },
+  {
+    "altName": "Luellen Lake",
+    "lat": "51.3403708",
+    "lon": "-115.9200622"
+  },
+  {
+    "altName": "Cascade Ponds",
+    "lat": "51.2129414",
+    "lon": "-115.5316134"
+  },
+  {
+    "altName": "Moose Meadows",
+    "lat": "52.6928105",
+    "lon": "-101.0302078"
+  },
+  {
+    "altName": "Healy Pass",
+    "lat": "51.0975720",
+    "lon": "-115.8651560"
+  },
+  {
+    "altName": "Pilot Pond",
+    "lat": "51.2286105",
+    "lon": "-115.8133144"
+  },
+  {
+    "altName": "Healy Pass",
+    "lat": "51.0975720",
+    "lon": "-115.8651560"
+  },
+  {
+    "altName": "Cascade Valley",
+    "lat": "49.3762768",
+    "lon": "-121.2822226"
+  },
+  {
+    "altName": "Egypt Lake",
+    "lat": "51.1004551",
+    "lon": "-115.9045102"
+  },
+  {
+    "altName": "Flint's Park",
+    "lat": "53.5672521",
+    "lon": "-113.3279025"
+  },
+  {
+    "altName": "Luellen Lake",
+    "lat": "51.3403708",
+    "lon": "-115.9200622"
+  },
+  {
+    "altName": "Harrison Lake",
+    "lat": "49.5299316",
+    "lon": "-121.8097017"
+  },
+  {
+    "altName": "Cascade Ponds",
+    "lat": "51.2129414",
+    "lon": "-115.5316134"
+  },
+  {
+    "altName": "Upper Stoney",
+    "lat": "43.2137372",
+    "lon": "-79.7594020"
+  },
+  {
+    "altName": "Whistling Valley",
+    "lat": "51.1094935",
+    "lon": "-115.9267027"
+  },
+  {
+    "altName": "Ball Pass",
+    "lat": "51.1260838",
+    "lon": "-115.9892092"
+  },
+  {
+    "altName": "Cascade Valley",
+    "lat": "49.3762768",
+    "lon": "-121.2822226"
+  },
+  {
+    "altName": "Whistling Pass",
+    "lat": "49.6273323",
+    "lon": "-114.5088942"
+  },
+  {
+    "altName": "Ink Pots",
+    "lat": "51.2785717",
+    "lon": "-115.8235757"
+  },
+  {
+    "altName": "Red Deer River North",
+    "lat": "51.6569524",
+    "lon": "-115.2781418"
+  },
+  {
+    "altName": "Valleyview Dog",
+    "lat": "52.0570361",
+    "lon": "-122.1138541"
+  },
+  {
+    "altName": "Healy Pass",
+    "lat": "51.0975720",
+    "lon": "-115.8651560"
+  },
+  {
+    "altName": "Marsh Boardwalk",
+    "lat": "44.4074165",
+    "lon": "-78.7717768"
+  },
+  {
+    "altName": "Water Tower",
+    "lat": "53.8940040",
+    "lon": "-122.8311722"
+  },
+  {
+    "altName": "Smith Lake",
+    "lat": "45.3356079",
+    "lon": "-66.2604141"
+  },
+  {
+    "altName": "Sundance",
+    "lat": "50.8977765",
+    "lon": "-114.0427229"
+  },
+  {
+    "altName": "Discovery",
+    "lat": "49.6608679",
+    "lon": "-112.7732153"
+  },
+  {
+    "altName": "Allenby Pass",
+    "lat": "50.9636959",
+    "lon": "-115.5815371"
+  },
+  {
+    "altName": "Brewster Creek",
+    "lat": "50.9868405",
+    "lon": "-115.5493298"
+  },
+  {
+    "altName": "Cascade Valley",
+    "lat": "49.3762768",
+    "lon": "-121.2822226"
+  },
+  {
+    "altName": "Spray River East",
+    "lat": "51.1393011",
+    "lon": "-115.5382048"
+  },
+  {
+    "altName": "Sharon's",
+    "lat": "45.1234070",
+    "lon": "-63.3515471"
+  },
+  {
+    "altName": "Marvel Lake",
+    "lat": "50.8776721",
+    "lon": "-115.5578273"
+  },
+  {
+    "altName": "Cascade Valley",
+    "lat": "49.3762768",
+    "lon": "-121.2822226"
+  },
+  {
+    "altName": "The Snake",
+    "lat": "43.5522753",
+    "lon": "-79.7047644"
+  },
+  {
+    "altName": "Citadel Pass",
+    "lat": "51.0193976",
+    "lon": "-115.7106467"
+  },
+  {
+    "altName": "Discovery",
+    "lat": "49.6608679",
+    "lon": "-112.7732153"
+  },
+  {
+    "altName": "Whistling Valley",
+    "lat": "51.1094935",
+    "lon": "-115.9267027"
+  },
+  {
+    "altName": "Dormer Pass",
+    "lat": "51.4432941",
+    "lon": "-115.5703114"
+  },
+  {
+    "altName": "Marsh Boardwalk",
+    "lat": "44.4074165",
+    "lon": "-78.7717768"
+  },
+  {
+    "altName": "Palliser Pass",
+    "lat": "50.7080833",
+    "lon": "-115.3871021"
+  },
+  {
+    "altName": "Scalp Creek",
+    "lat": "50.0145787",
+    "lon": "-89.7358825"
+  },
+  {
+    "altName": "Sharon's",
+    "lat": "45.1234070",
+    "lon": "-63.3515471"
+  },
+  {
+    "altName": "Middle Spray River",
+    "lat": "50.9917787",
+    "lon": "-115.4562732"
+  },
+  {
+    "altName": "Redearth Pass",
+    "lat": "51.0857873",
+    "lon": "-115.8856988"
+  },
+  {
+    "altName": "Lake Minnewanka",
+    "lat": "51.2562171",
+    "lon": "-115.4609250"
+  },
+  {
+    "altName": "Sawback Lake",
+    "lat": "51.3499987",
+    "lon": "-115.7690846"
+  },
+  {
+    "altName": "Water Tower",
+    "lat": "53.8940040",
+    "lon": "-122.8311722"
+  },
+  {
+    "altName": "Marsh Boardwalk",
+    "lat": "44.4074165",
+    "lon": "-78.7717768"
+  },
+  {
+    "altName": "Marsh Boardwalk",
+    "lat": "44.4074165",
+    "lon": "-78.7717768"
+  },
+  {
+    "altName": "Pharaoh Creek",
+    "lat": "50.3110522",
+    "lon": "-116.5063698"
+  },
+  {
+    "altName": "Forty Mile Creek",
+    "lat": "51.2096312",
+    "lon": "-115.5936318"
+  },
+  {
+    "altName": "Cascade Ponds",
+    "lat": "51.2129414",
+    "lon": "-115.5316134"
+  },
+  {
+    "altName": "Egypt Lake",
+    "lat": "51.1004551",
+    "lon": "-115.9045102"
+  },
+  {
+    "altName": "Upper Stoney",
+    "lat": "43.2137372",
+    "lon": "-79.7594020"
+  },
+  {
+    "altName": "Pharaoh Creek",
+    "lat": "50.3110522",
+    "lon": "-116.5063698"
+  },
+  {
+    "altName": "Rundle Riverside",
+    "lat": "51.1197689",
+    "lon": "-115.4204799"
+  },
+  {
+    "altName": "Discovery",
+    "lat": "49.6608679",
+    "lon": "-112.7732153"
+  },
+  {
+    "altName": "Water Tower",
+    "lat": "53.8940040",
+    "lon": "-122.8311722"
+  },
+  {
+    "altName": "Redearth Creek",
+    "lat": "56.5363415",
+    "lon": "-115.2474946"
+  },
+  {
+    "altName": "Elk Lake",
+    "lat": "48.5285907",
+    "lon": "-123.3969737"
+  },
+  {
+    "altName": "Spray River West",
+    "lat": "51.1609634",
+    "lon": "-115.5598832"
+  },
+  {
+    "altName": "Burstall Pass",
+    "lat": "50.7612933",
+    "lon": "-115.3753054"
+  },
+  {
+    "altName": "Talc Lake",
+    "lat": "51.0818172",
+    "lon": "-115.8960082"
+  },
+  {
+    "altName": "Owl Lake",
+    "lat": "57.3634786",
+    "lon": "-94.5697712"
+  },
+  {
+    "altName": "Verdant Creek",
+    "lat": "50.9971265",
+    "lon": "-115.8276189"
+  },
+  {
+    "altName": "Lake Minnewanka",
+    "lat": "51.2562171",
+    "lon": "-115.4609250"
+  },
+  {
+    "altName": "Egypt Lake",
+    "lat": "51.1004551",
+    "lon": "-115.9045102"
+  },
+  {
+    "altName": "Pharaoh Creek",
+    "lat": "50.3110522",
+    "lon": "-116.5063698"
+  },
+  {
+    "altName": "Waterslide",
+    "lat": "49.2865023",
+    "lon": "-123.1441033"
+  },
+  {
+    "altName": "Johnston Creek",
+    "lat": "51.3157869",
+    "lon": "-115.8497263"
+  },
+  {
+    "altName": "Sulphur Mountain",
+    "lat": "51.1236232",
+    "lon": "-115.5550275"
+  },
+  {
+    "altName": "Egypt Lake",
+    "lat": "51.1004551",
+    "lon": "-115.9045102"
+  },
+  {
+    "altName": "Ink Pots",
+    "lat": "51.2785717",
+    "lon": "-115.8235757"
+  },
+  {
+    "altName": "Spray River East",
+    "lat": "51.1393011",
+    "lon": "-115.5382048"
+  },
+  {
+    "altName": "Marsh Boardwalk",
+    "lat": "44.4074165",
+    "lon": "-78.7717768"
+  },
+  {
+    "altName": "Pharaoh Creek",
+    "lat": "50.3110522",
+    "lon": "-116.5063698"
+  },
+  {
+    "altName": "Surprise Corner to Hoodoos",
+    "lat": "51.1771402",
+    "lon": "-115.5447347"
+  },
+  {
+    "altName": "Sundance Canyon",
+    "lat": "51.1536574",
+    "lon": "-115.6130269"
+  },
+  {
+    "altName": "Cascade Valley",
+    "lat": "49.3762768",
+    "lon": "-121.2822226"
+  },
+  {
+    "altName": "Peyto Pit Road",
+    "lat": "51.1897556",
+    "lon": "-115.5053766"
+  },
+  {
+    "altName": "Forty Mile Creek",
+    "lat": "51.2096312",
+    "lon": "-115.5936318"
+  },
+  {
+    "altName": "Lake Minnewanka",
+    "lat": "51.2562171",
+    "lon": "-115.4609250"
+  },
+  {
+    "altName": "Johnston Canyon P2",
+    "lat": "51.2694597",
+    "lon": "-115.8330135"
+  },
+  {
+    "altName": "Cascade Valley",
+    "lat": "49.3762768",
+    "lon": "-121.2822226"
+  },
+  {
+    "altName": "Elk Lake",
+    "lat": "48.5285907",
+    "lon": "-123.3969737"
+  },
+  {
+    "altName": "Rockbound Lake",
+    "lat": "49.8816175",
+    "lon": "-92.5344168"
+  },
+  {
+    "altName": "Block Lakes",
+    "lat": "51.3716042",
+    "lon": "-115.8421979"
+  },
+  {
+    "altName": "Allenby Pass",
+    "lat": "50.9636959",
+    "lon": "-115.5815371"
+  },
+  {
+    "altName": "Mystic Pass",
+    "lat": "51.3051379",
+    "lon": "-115.7608870"
+  },
+  {
+    "altName": "Cascade Valley",
+    "lat": "49.3762768",
+    "lon": "-121.2822226"
+  },
+  {
+    "altName": "Healy Creek",
+    "lat": "50.5752758",
+    "lon": "-117.2226986"
+  },
+  {
+    "altName": "Johnston Creek",
+    "lat": "51.3157869",
+    "lon": "-115.8497263"
+  },
+  {
+    "altName": "Cory Pass",
+    "lat": "51.2041128",
+    "lon": "-115.6772404"
+  },
+  {
+    "altName": "Marsh Boardwalk",
+    "lat": "44.4074165",
+    "lon": "-78.7717768"
+  },
+  {
+    "altName": "C-Level Cirque",
+    "lat": "51.2470836",
+    "lon": "-115.5333527"
+  },
+  {
+    "altName": "Banff Legacy Trail",
+    "lat": "51.1009409",
+    "lon": "-115.3614911"
+  },
+  {
+    "altName": "Lake Minnewanka",
+    "lat": "51.2562171",
+    "lon": "-115.4609250"
+  },
+  {
+    "altName": "Simpson Pass",
+    "lat": "51.0802462",
+    "lon": "-115.8310553"
+  },
+  {
+    "altName": "Healy Pass",
+    "lat": "51.0975720",
+    "lon": "-115.8651560"
+  },
+  {
+    "altName": "Shadow Lake",
+    "lat": "44.7159380",
+    "lon": "-78.7909366"
+  },
+  {
+    "altName": "Ink Pots",
+    "lat": "51.2785717",
+    "lon": "-115.8235757"
+  },
+  {
+    "altName": "Citadel Pass",
+    "lat": "51.0193976",
+    "lon": "-115.7106467"
+  },
+  {
+    "altName": "Lake Minnewanka",
+    "lat": "51.2562171",
+    "lon": "-115.4609250"
+  },
+  {
+    "altName": "Brewster Creek",
+    "lat": "50.9868405",
+    "lon": "-115.5493298"
+  },
+  {
+    "altName": "Clearwater River",
+    "lat": "51.9965436",
+    "lon": "-115.3953085"
+  },
+  {
+    "altName": "Cascade Valley",
+    "lat": "49.3762768",
+    "lon": "-121.2822226"
+  },
+  {
+    "altName": "Egypt Lake",
+    "lat": "51.1004551",
+    "lon": "-115.9045102"
+  },
+  {
+    "altName": "Gibbon Pass",
+    "lat": "51.1861950",
+    "lon": "-115.9638858"
+  },
+  {
+    "altName": "Cutline",
+    "lat": "50.7701616",
+    "lon": "-114.5523337"
+  },
+  {
+    "altName": "Forty Mile Summit",
+    "lat": "51.3429279",
+    "lon": "-115.7326280"
+  },
+  {
+    "altName": "Bighorn Creek",
+    "lat": "51.7454372",
+    "lon": "-115.5386202"
+  },
+  {
+    "altName": "Egypt Lake",
+    "lat": "51.1004551",
+    "lon": "-115.9045102"
+  },
+  {
+    "altName": "Ink Pots",
+    "lat": "51.2785717",
+    "lon": "-115.8235757"
+  },
+  {
+    "altName": "Boom Lake",
+    "lat": "59.5712824",
+    "lon": "-108.6827242"
+  },
+  {
+    "altName": "Elkhorn East",
+    "lat": "50.4366833",
+    "lon": "-116.2204409"
+  },
+  {
+    "altName": "Shadow Lake",
+    "lat": "44.7159380",
+    "lon": "-78.7909366"
+  },
+  {
+    "altName": "Mystic Pass",
+    "lat": "51.3051379",
+    "lon": "-115.7608870"
+  },
+  {
+    "altName": "Sundance",
+    "lat": "50.8977765",
+    "lon": "-114.0427229"
+  },
+  {
+    "altName": "Copper Lake",
+    "lat": "45.4038740",
+    "lon": "-61.9817735"
+  },
+  {
+    "altName": "Lake Minnewanka",
+    "lat": "51.2562171",
+    "lon": "-115.4609250"
+  },
+  {
+    "altName": "Rockbound Lake",
+    "lat": "49.8816175",
+    "lon": "-92.5344168"
+  },
+  {
+    "altName": "Discovery",
+    "lat": "49.6608679",
+    "lon": "-112.7732153"
+  },
+  {
+    "altName": "Cascade Valley",
+    "lat": "49.3762768",
+    "lon": "-121.2822226"
+  },
+  {
+    "altName": "Cascade Valley",
+    "lat": "49.3762768",
+    "lon": "-121.2822226"
+  },
+  {
+    "altName": "Whistling Valley",
+    "lat": "51.1094935",
+    "lon": "-115.9267027"
+  },
+  {
+    "altName": "Indianhead Creek",
+    "lat": "50.5267505",
+    "lon": "-103.6467878"
+  },
+  {
+    "altName": "Cascade Valley",
+    "lat": "49.3762768",
+    "lon": "-121.2822226"
+  },
+  {
+    "altName": "Rainbow Lake",
+    "lat": "58.5025050",
+    "lon": "-119.4002790"
+  },
+  {
+    "altName": "Tunnel Mountain Drive",
+    "lat": "51.1794278",
+    "lon": "-115.5616815"
+  },
+  {
+    "altName": "Moose Meadows",
+    "lat": "52.6928105",
+    "lon": "-101.0302078"
+  },
+  {
+    "altName": "Lake Minnewanka",
+    "lat": "51.2562171",
+    "lon": "-115.4609250"
+  },
+  {
+    "altName": "Cascade Valley",
+    "lat": "49.3762768",
+    "lon": "-121.2822226"
+  },
+  {
+    "altName": "Lake Minnewanka",
+    "lat": "51.2562171",
+    "lon": "-115.4609250"
+  },
+  {
+    "altName": "Shadow Lake",
+    "lat": "44.7159380",
+    "lon": "-78.7909366"
+  },
+  {
+    "altName": "Cave Avenue",
+    "lat": "51.1720136",
+    "lon": "-115.5718908"
+  },
+  {
+    "altName": "Surprise Corner to Hoodoos",
+    "lat": "51.1771402",
+    "lon": "-115.5447347"
+  },
+  {
+    "altName": "Elk Lake",
+    "lat": "48.5285907",
+    "lon": "-123.3969737"
+  },
+  {
+    "altName": "Johnston Creek",
+    "lat": "51.3157869",
+    "lon": "-115.8497263"
+  },
+  {
+    "altName": "Cascade Ponds",
+    "lat": "51.2129414",
+    "lon": "-115.5316134"
+  },
+  {
+    "altName": "Brewster Creek",
+    "lat": "50.9868405",
+    "lon": "-115.5493298"
+  },
+  {
+    "altName": "Banff Avenue",
+    "lat": "51.1727998",
+    "lon": "-115.5712056"
+  },
+  {
+    "altName": "Ink Pots",
+    "lat": "51.2785717",
+    "lon": "-115.8235757"
+  },
+  {
+    "altName": "Red Deer River",
+    "lat": "51.5522664",
+    "lon": "-112.8942530"
+  },
+  {
+    "altName": "Cascade Amphitheatre",
+    "lat": "51.2298772",
+    "lon": "-115.5845135"
+  },
+  {
+    "altName": "Ink Pots",
+    "lat": "51.2785717",
+    "lon": "-115.8235757"
+  },
+  {
+    "altName": "Middle Spray River",
+    "lat": "50.9917787",
+    "lon": "-115.4562732"
+  },
+  {
+    "altName": "Hoodoos Interpretive",
+    "lat": "51.1888787",
+    "lon": "-115.5224417"
+  },
+  {
+    "altName": "Lake Minnewanka",
+    "lat": "51.2562171",
+    "lon": "-115.4609250"
+  },
+  {
+    "altName": "Discovery",
+    "lat": "49.6608679",
+    "lon": "-112.7732153"
+  },
+  {
+    "altName": "Boom Lake",
+    "lat": "59.5712824",
+    "lon": "-108.6827242"
+  },
+  {
+    "altName": "Lake Minnewanka",
+    "lat": "51.2562171",
+    "lon": "-115.4609250"
+  },
+  {
+    "altName": "Elk Pass",
+    "lat": "49.7347664",
+    "lon": "-125.8422206"
+  },
+  {
+    "altName": "Cave Avenue",
+    "lat": "51.1720136",
+    "lon": "-115.5718908"
+  },
+  {
+    "altName": "Red Deer River",
+    "lat": "51.5522664",
+    "lon": "-112.8942530"
+  },
+  {
+    "altName": "Pharaoh Creek",
+    "lat": "50.3110522",
+    "lon": "-116.5063698"
+  },
+  {
+    "altName": "Healy Creek",
+    "lat": "50.5752758",
+    "lon": "-117.2226986"
+  },
+  {
+    "altName": "Red Deer River",
+    "lat": "51.5522664",
+    "lon": "-112.8942530"
+  },
+  {
+    "altName": "Brewster Creek",
+    "lat": "50.9868405",
+    "lon": "-115.5493298"
+  },
+  {
+    "altName": "Ink Pots",
+    "lat": "51.2785717",
+    "lon": "-115.8235757"
+  },
+  {
+    "altName": "Cave Avenue",
+    "lat": "51.1720136",
+    "lon": "-115.5718908"
+  },
+  {
+    "altName": "Surprise Corner to Hoodoos",
+    "lat": "51.1771402",
+    "lon": "-115.5447347"
+  },
+  {
+    "altName": "Bryant Creek",
+    "lat": "52.5522565",
+    "lon": "-124.9835457"
+  },
+  {
+    "altName": "Banff",
+    "lat": "51.1750760",
+    "lon": "-115.5720773"
+  },
+  {
+    "altName": "Valleyview",
+    "lat": "55.0666670",
+    "lon": "-117.2833330"
+  },
+  {
+    "altName": "Banff Avenue",
+    "lat": "51.1727998",
+    "lon": "-115.5712056"
+  },
+  {
+    "altName": "Surprise Corner to Hoodoos",
+    "lat": "51.1771402",
+    "lon": "-115.5447347"
+  },
+  {
+    "altName": "Discovery",
+    "lat": "49.6608679",
+    "lon": "-112.7732153"
+  },
+  {
+    "altName": "Cascade Valley",
+    "lat": "49.3762768",
+    "lon": "-121.2822226"
+  },
+  {
+    "altName": "Forty Mile Summit",
+    "lat": "51.3429279",
+    "lon": "-115.7326280"
+  },
+  {
+    "altName": "Banff Avenue",
+    "lat": "51.1727998",
+    "lon": "-115.5712056"
+  },
+  {
+    "altName": "Valleyview Dog",
+    "lat": "52.0570361",
+    "lon": "-122.1138541"
+  },
+  {
+    "altName": "Goat Creek",
+    "lat": "52.4700456",
+    "lon": "-120.2255279"
+  },
+  {
+    "altName": "Horseshoe Lake",
+    "lat": "52.2375277",
+    "lon": "-90.7899800"
+  },
+  {
+    "altName": "Brewster Creek",
+    "lat": "50.9868405",
+    "lon": "-115.5493298"
+  },
+  {
+    "altName": "Sulphur Mountain",
+    "lat": "51.1236232",
+    "lon": "-115.5550275"
+  },
+  {
+    "altName": "Egypt Lake",
+    "lat": "51.1004551",
+    "lon": "-115.9045102"
+  },
+  {
+    "altName": "Surprise Corner to Hoodoos",
+    "lat": "51.1771402",
+    "lon": "-115.5447347"
+  },
+  {
+    "altName": "Tunnel Campground",
+    "lat": "51.1880155",
+    "lon": "-115.5383144"
+  },
+  {
+    "altName": "Sharon's",
+    "lat": "45.1234070",
+    "lon": "-63.3515471"
+  },
+  {
+    "altName": "Allenby Pass",
+    "lat": "50.9636959",
+    "lon": "-115.5815371"
+  },
+  {
+    "altName": "Banff Legacy Trail",
+    "lat": "51.1009409",
+    "lon": "-115.3614911"
+  },
+  {
+    "altName": "Pilot Pond",
+    "lat": "51.2286105",
+    "lon": "-115.8133144"
+  },
+  {
+    "altName": "Red Deer River North",
+    "lat": "51.6569524",
+    "lon": "-115.2781418"
+  },
+  {
+    "altName": "Sulphur Mountain",
+    "lat": "51.1236232",
+    "lon": "-115.5550275"
+  },
+  {
+    "altName": "Marsh Boardwalk",
+    "lat": "44.4074165",
+    "lon": "-78.7717768"
+  },
+  {
+    "altName": "Healy Creek",
+    "lat": "50.5752758",
+    "lon": "-117.2226986"
+  },
+  {
+    "altName": "Egypt Lake",
+    "lat": "51.1004551",
+    "lon": "-115.9045102"
+  },
+  {
+    "altName": "Spray River West",
+    "lat": "51.1609634",
+    "lon": "-115.5598832"
+  },
+  {
+    "altName": "Scalp Creek",
+    "lat": "50.0145787",
+    "lon": "-89.7358825"
+  },
+  {
+    "altName": "Tunnel Campground",
+    "lat": "51.1880155",
+    "lon": "-115.5383144"
+  },
+  {
+    "altName": "Egypt Lake",
+    "lat": "51.1004551",
+    "lon": "-115.9045102"
+  },
+  {
+    "altName": "Brewster Creek",
+    "lat": "50.9868405",
+    "lon": "-115.5493298"
+  },
+  {
+    "altName": "Lake Minnewanka",
+    "lat": "51.2562171",
+    "lon": "-115.4609250"
+  },
+  {
+    "altName": "Johnston Canyon",
+    "lat": "51.2536117",
+    "lon": "-115.8379548"
+  },
+  {
+    "altName": "Healy Pass",
+    "lat": "51.0975720",
+    "lon": "-115.8651560"
+  },
+  {
+    "altName": "Lake Minnewanka",
+    "lat": "51.2562171",
+    "lon": "-115.4609250"
+  },
+  {
+    "altName": "Palliser Pass",
+    "lat": "50.7080833",
+    "lon": "-115.3871021"
+  },
+  {
+    "altName": "Spray River West",
+    "lat": "51.1609634",
+    "lon": "-115.5598832"
+  },
+  {
+    "altName": "Spray River East",
+    "lat": "51.1393011",
+    "lon": "-115.5382048"
+  },
+  {
+    "altName": "Taylor Lake",
+    "lat": "47.4393146",
+    "lon": "-79.9937400"
+  },
+  {
+    "altName": "Lake Minnewanka",
+    "lat": "51.2562171",
+    "lon": "-115.4609250"
+  },
+  {
+    "altName": "Johnston Canyon",
+    "lat": "51.2536117",
+    "lon": "-115.8379548"
+  },
+  {
+    "altName": "Moose Meadows",
+    "lat": "52.6928105",
+    "lon": "-101.0302078"
+  },
+  {
+    "altName": "Spray River West",
+    "lat": "51.1609634",
+    "lon": "-115.5598832"
+  },
+  {
+    "altName": "Simpson Pass",
+    "lat": "51.0802462",
+    "lon": "-115.8310553"
+  },
+  {
+    "altName": "Panther River",
+    "lat": "51.6343742",
+    "lon": "-115.5340159"
+  },
+  {
+    "altName": "Scalp Creek",
+    "lat": "50.0145787",
+    "lon": "-89.7358825"
+  },
+  {
+    "altName": "Sharon's",
+    "lat": "45.1234070",
+    "lon": "-63.3515471"
+  },
+  {
+    "altName": "Sharon's",
+    "lat": "45.1234070",
+    "lon": "-63.3515471"
+  },
+  {
+    "altName": "Sharon's",
+    "lat": "45.1234070",
+    "lon": "-63.3515471"
+  },
+  {
+    "altName": "Tunnel Mountain Summit",
+    "lat": "51.1771082",
+    "lon": "-115.5604754"
+  },
+  {
+    "altName": "Twin Lakes",
+    "lat": "50.0918374",
+    "lon": "-123.0084215"
+  },
+  {
+    "altName": "Cascade Ponds",
+    "lat": "51.2129414",
+    "lon": "-115.5316134"
+  },
+  {
+    "altName": "Banff Legacy Trail",
+    "lat": "51.1009409",
+    "lon": "-115.3614911"
+  },
+  {
+    "altName": "Spray River West",
+    "lat": "51.1609634",
+    "lon": "-115.5598832"
+  },
+  {
+    "altName": "Hoodoos Interpretive",
+    "lat": "51.1888787",
+    "lon": "-115.5224417"
+  },
+  {
+    "altName": "Aylmer Pass",
+    "lat": "51.3175740",
+    "lon": "-115.4553513"
+  },
+  {
+    "altName": "Discovery",
+    "lat": "49.6608679",
+    "lon": "-112.7732153"
+  },
+  {
+    "altName": "Valleyview Dog",
+    "lat": "52.0570361",
+    "lon": "-122.1138541"
+  },
+  {
+    "altName": "Egypt Lake",
+    "lat": "51.1004551",
+    "lon": "-115.9045102"
+  },
+  {
+    "altName": "Edith Pass",
+    "lat": "51.1876606",
+    "lon": "-114.1704096"
+  },
+  {
+    "altName": "Banff",
+    "lat": "51.1750760",
+    "lon": "-115.5720773"
+  },
+  {
+    "altName": "Dormer River",
+    "lat": "51.5846372",
+    "lon": "-115.5471042"
+  },
+  {
+    "altName": "Marsh Boardwalk",
+    "lat": "44.4074165",
+    "lon": "-78.7717768"
+  },
+  {
+    "altName": "Valleyview",
+    "lat": "55.0666670",
+    "lon": "-117.2833330"
+  },
+  {
+    "altName": "Elk Lake",
+    "lat": "48.5285907",
+    "lon": "-123.3969737"
+  },
+  {
+    "altName": "Egypt Lake",
+    "lat": "51.1004551",
+    "lon": "-115.9045102"
+  },
+  {
+    "altName": "Marsh Boardwalk",
+    "lat": "44.4074165",
+    "lon": "-78.7717768"
+  },
+  {
+    "altName": "Bryant Creek Shelter",
+    "lat": "50.8982839",
+    "lon": "-115.5190281"
+  },
+  {
+    "altName": "Whistling Valley",
+    "lat": "51.1094935",
+    "lon": "-115.9267027"
+  },
+  {
+    "altName": "Egypt Lake",
+    "lat": "51.1004551",
+    "lon": "-115.9045102"
+  },
+  {
+    "altName": "Peter's Creek",
+    "lat": "45.9666415",
+    "lon": "-66.7413223"
+  },
+  {
+    "altName": "Sharon's",
+    "lat": "45.1234070",
+    "lon": "-63.3515471"
+  },
+  {
+    "altName": "Egypt Lake",
+    "lat": "51.1004551",
+    "lon": "-115.9045102"
+  },
+  {
+    "altName": "Bighorn Campground",
+    "lat": "51.7319929",
+    "lon": "-115.5359758"
+  },
+  {
+    "altName": "Valleyview Dog",
+    "lat": "52.0570361",
+    "lon": "-122.1138541"
+  },
+  {
+    "altName": "Palliser Pass",
+    "lat": "50.7080833",
+    "lon": "-115.3871021"
+  },
+  {
+    "altName": "Shadow Lake",
+    "lat": "44.7159380",
+    "lon": "-78.7909366"
+  },
+  {
+    "altName": "Water Tower",
+    "lat": "53.8940040",
+    "lon": "-122.8311722"
+  },
+  {
+    "altName": "Banff Avenue",
+    "lat": "51.1727998",
+    "lon": "-115.5712056"
+  },
+  {
+    "altName": "Lake Minnewanka",
+    "lat": "51.2562171",
+    "lon": "-115.4609250"
+  },
+  {
+    "altName": "Marsh Boardwalk",
+    "lat": "44.4074165",
+    "lon": "-78.7717768"
+  },
+  {
+    "altName": "Pharaoh Creek",
+    "lat": "50.3110522",
+    "lon": "-116.5063698"
+  },
+  {
+    "altName": "Forty Mile Creek",
+    "lat": "51.2096312",
+    "lon": "-115.5936318"
+  },
+  {
+    "altName": "Pharaoh Creek",
+    "lat": "50.3110522",
+    "lon": "-116.5063698"
+  },
+  {
+    "altName": "Healy Creek",
+    "lat": "50.5752758",
+    "lon": "-117.2226986"
+  },
+  {
+    "altName": "Cave Avenue",
+    "lat": "51.1720136",
+    "lon": "-115.5718908"
+  },
+  {
+    "altName": "Silverton Falls",
+    "lat": "51.2727649",
+    "lon": "-115.9116163"
+  },
+  {
+    "altName": "Harvey Pass",
+    "lat": "49.4745476",
+    "lon": "-123.1863440"
+  },
+  {
+    "altName": "Shadow Lake",
+    "lat": "44.7159380",
+    "lon": "-78.7909366"
+  },
+  {
+    "altName": "Lake Minnewanka",
+    "lat": "51.2562171",
+    "lon": "-115.4609250"
+  },
+  {
+    "altName": "Red Deer River",
+    "lat": "51.5522664",
+    "lon": "-112.8942530"
+  },
+  {
+    "altName": "Whistling Valley",
+    "lat": "51.1094935",
+    "lon": "-115.9267027"
+  },
+  {
+    "altName": "Forty Mile Creek",
+    "lat": "51.2096312",
+    "lon": "-115.5936318"
+  },
+  {
+    "altName": "Cascade Ponds",
+    "lat": "51.2129414",
+    "lon": "-115.5316134"
+  },
+  {
+    "altName": "Cutline",
+    "lat": "50.7701616",
+    "lon": "-114.5523337"
+  },
+  {
+    "altName": "Bryant Creek",
+    "lat": "52.5522565",
+    "lon": "-124.9835457"
+  },
+  {
+    "altName": "Lake Minnewanka",
+    "lat": "51.2562171",
+    "lon": "-115.4609250"
+  },
+  {
+    "altName": "Cascade Valley",
+    "lat": "49.3762768",
+    "lon": "-121.2822226"
+  },
+  {
+    "altName": "Johnston Creek",
+    "lat": "51.3157869",
+    "lon": "-115.8497263"
+  },
+  {
+    "altName": "Leman Lake",
+    "lat": "50.7511413",
+    "lon": "-115.4199486"
+  },
+  {
+    "altName": "Cascade Valley",
+    "lat": "49.3762768",
+    "lon": "-121.2822226"
+  },
+  {
+    "altName": "Banff Avenue",
+    "lat": "51.1727998",
+    "lon": "-115.5712056"
+  },
+  {
+    "altName": "Simpson Pass",
+    "lat": "51.0802462",
+    "lon": "-115.8310553"
+  },
+  {
+    "altName": "Cascade Amphitheatre",
+    "lat": "51.2298772",
+    "lon": "-115.5845135"
+  },
+  {
+    "altName": "Old Forestry Road",
+    "lat": "46.0529916",
+    "lon": "-62.8033211"
+  },
+  {
+    "altName": "Tunnel Campground",
+    "lat": "51.1880155",
+    "lon": "-115.5383144"
+  },
+  {
+    "altName": "Edith Pass",
+    "lat": "51.1876606",
+    "lon": "-114.1704096"
+  },
+  {
+    "altName": "Indianhead Creek",
+    "lat": "50.5267505",
+    "lon": "-103.6467878"
+  },
+  {
+    "altName": "Sulphur Mountain",
+    "lat": "51.1236232",
+    "lon": "-115.5550275"
+  },
+  {
+    "altName": "Aylmer Lookout",
+    "lat": "51.2886000",
+    "lon": "-115.4231100"
+  },
+  {
+    "altName": "Spray Quarry",
+    "lat": "51.0764695",
+    "lon": "-115.3660482"
+  },
+  {
+    "altName": "Cascade Valley",
+    "lat": "49.3762768",
+    "lon": "-121.2822226"
+  },
+  {
+    "altName": "Twin Lakes",
+    "lat": "50.0918374",
+    "lon": "-123.0084215"
+  },
+  {
+    "altName": "Egypt Lake",
+    "lat": "51.1004551",
+    "lon": "-115.9045102"
+  },
+  {
+    "altName": "Sundance",
+    "lat": "50.8977765",
+    "lon": "-114.0427229"
+  },
+  {
+    "altName": "Discovery",
+    "lat": "49.6608679",
+    "lon": "-112.7732153"
+  },
+  {
+    "altName": "Peter's Creek",
+    "lat": "45.9666415",
+    "lon": "-66.7413223"
+  },
+  {
+    "altName": "Lake Minnewanka",
+    "lat": "51.2562171",
+    "lon": "-115.4609250"
+  },
+  {
+    "altName": "Forty Mile Creek",
+    "lat": "51.2096312",
+    "lon": "-115.5936318"
+  },
+  {
+    "altName": "Tunnel Mountain Summit",
+    "lat": "51.1771082",
+    "lon": "-115.5604754"
+  },
+  {
+    "altName": "Citadel Pass",
+    "lat": "51.0193976",
+    "lon": "-115.7106467"
+  },
+  {
+    "altName": "Whistling Valley",
+    "lat": "51.1094935",
+    "lon": "-115.9267027"
+  },
+  {
+    "altName": "Rockbound Lake",
+    "lat": "49.8816175",
+    "lon": "-92.5344168"
+  },
+  {
+    "altName": "Assiniboine Pass",
+    "lat": "50.9216023",
+    "lon": "-115.6052565"
+  },
+  {
+    "altName": "Wonder Pass",
+    "lat": "50.8925205",
+    "lon": "-115.5943903"
+  },
+  {
+    "altName": "Two Jack Lakeside",
+    "lat": "51.2240753",
+    "lon": "-115.5011448"
+  },
+  {
+    "altName": "Ink Pots",
+    "lat": "51.2785717",
+    "lon": "-115.8235757"
+  },
+  {
+    "altName": "Spray River West",
+    "lat": "51.1609634",
+    "lon": "-115.5598832"
+  },
+  {
+    "altName": "Lake Minnewanka",
+    "lat": "51.2562171",
+    "lon": "-115.4609250"
+  },
+  {
+    "altName": "Redearth Creek",
+    "lat": "56.5363415",
+    "lon": "-115.2474946"
+  },
+  {
+    "altName": "Discovery",
+    "lat": "49.6608679",
+    "lon": "-112.7732153"
+  },
+  {
+    "altName": "Ink Pots",
+    "lat": "51.2785717",
+    "lon": "-115.8235757"
+  },
+  {
+    "altName": "Moose Meadows",
+    "lat": "52.6928105",
+    "lon": "-101.0302078"
+  },
+  {
+    "altName": "Ink Pots",
+    "lat": "51.2785717",
+    "lon": "-115.8235757"
+  },
+  {
+    "altName": "Cascade Ponds",
+    "lat": "51.2129414",
+    "lon": "-115.5316134"
+  },
+  {
+    "altName": "Badger Pass",
+    "lat": "51.4109438",
+    "lon": "-115.8942680"
+  },
+  {
+    "altName": "Flint's Park",
+    "lat": "53.5672521",
+    "lon": "-113.3279025"
+  },
+  {
+    "altName": "Lake Minnewanka",
+    "lat": "51.2562171",
+    "lon": "-115.4609250"
+  },
+  {
+    "altName": "Leman Lake",
+    "lat": "50.7511413",
+    "lon": "-115.4199486"
+  },
+  {
+    "altName": "Boom Lake",
+    "lat": "59.5712824",
+    "lon": "-108.6827242"
+  },
+  {
+    "altName": "Scalp Creek",
+    "lat": "50.0145787",
+    "lon": "-89.7358825"
+  },
+  {
+    "altName": "Cascade Valley",
+    "lat": "49.3762768",
+    "lon": "-121.2822226"
+  },
+  {
+    "altName": "Banff Legacy Trail",
+    "lat": "51.1009409",
+    "lon": "-115.3614911"
+  },
+  {
+    "altName": "Surprise Corner to Hoodoos",
+    "lat": "51.1771402",
+    "lon": "-115.5447347"
+  },
+  {
+    "altName": "Lake Minnewanka",
+    "lat": "51.2562171",
+    "lon": "-115.4609250"
+  },
+  {
+    "altName": "Clearwater River",
+    "lat": "51.9965436",
+    "lon": "-115.3953085"
+  },
+  {
+    "altName": "Aylmer Lookout",
+    "lat": "51.2886000",
+    "lon": "-115.4231100"
+  },
+  {
+    "altName": "Marsh Boardwalk",
+    "lat": "44.4074165",
+    "lon": "-78.7717768"
+  },
+  {
+    "altName": "Assiniboine Pass",
+    "lat": "50.9216023",
+    "lon": "-115.6052565"
+  },
+  {
+    "altName": "Bryant Creek",
+    "lat": "52.5522565",
+    "lon": "-124.9835457"
+  },
+  {
+    "altName": "Banff Avenue",
+    "lat": "51.1727998",
+    "lon": "-115.5712056"
+  },
+  {
+    "altName": "Scalp Creek",
+    "lat": "50.0145787",
+    "lon": "-89.7358825"
+  },
+  {
+    "altName": "Badger Pass",
+    "lat": "51.4109438",
+    "lon": "-115.8942680"
+  },
+  {
+    "altName": "Whistling Pass",
+    "lat": "49.6273323",
+    "lon": "-114.5088942"
+  },
+  {
+    "altName": "Brewster Creek",
+    "lat": "50.9868405",
+    "lon": "-115.5493298"
+  },
+  {
+    "altName": "Spray River West",
+    "lat": "51.1609634",
+    "lon": "-115.5598832"
+  },
+  {
+    "altName": "Banff Avenue",
+    "lat": "51.1727998",
+    "lon": "-115.5712056"
+  },
+  {
+    "altName": "Forty Mile Creek",
+    "lat": "51.2096312",
+    "lon": "-115.5936318"
+  },
+  {
+    "altName": "Scarab Lake",
+    "lat": "51.0989158",
+    "lon": "-115.9167935"
+  },
+  {
+    "altName": "Scalp Creek",
+    "lat": "50.0145787",
+    "lon": "-89.7358825"
+  },
+  {
+    "altName": "Red Deer River",
+    "lat": "51.5522664",
+    "lon": "-112.8942530"
+  },
+  {
+    "altName": "Valleyview Dog",
+    "lat": "52.0570361",
+    "lon": "-122.1138541"
+  },
+  {
+    "altName": "Pharaoh Creek",
+    "lat": "50.3110522",
+    "lon": "-116.5063698"
+  },
+  {
+    "altName": "Spray River West",
+    "lat": "51.1609634",
+    "lon": "-115.5598832"
+  },
+  {
+    "altName": "Rockbound Lake",
+    "lat": "49.8816175",
+    "lon": "-92.5344168"
+  },
+  {
+    "altName": "Whistling Pass",
+    "lat": "49.6273323",
+    "lon": "-114.5088942"
+  },
+  {
+    "altName": "Red Deer River",
+    "lat": "51.5522664",
+    "lon": "-112.8942530"
+  },
+  {
+    "altName": "Arnica Lake",
+    "lat": "52.7435191",
+    "lon": "-125.3332687"
+  },
+  {
+    "altName": "Lake Minnewanka",
+    "lat": "51.2562171",
+    "lon": "-115.4609250"
+  },
+  {
+    "altName": "Pilot Pond",
+    "lat": "51.2286105",
+    "lon": "-115.8133144"
+  },
+  {
+    "altName": "Waterslide",
+    "lat": "49.2865023",
+    "lon": "-123.1441033"
+  },
+  {
+    "altName": "Forty Mile Creek",
+    "lat": "51.2096312",
+    "lon": "-115.5936318"
+  },
+  {
+    "altName": "Sulphur Mountain",
+    "lat": "51.1236232",
+    "lon": "-115.5550275"
+  },
+  {
+    "altName": "Valleyview Dog",
+    "lat": "52.0570361",
+    "lon": "-122.1138541"
+  },
+  {
+    "altName": "Owl Lake",
+    "lat": "57.3634786",
+    "lon": "-94.5697712"
+  },
+  {
+    "altName": "Elkhorn West",
+    "lat": "47.5749022",
+    "lon": "-80.8759702"
+  },
+  {
+    "altName": "Spray River West",
+    "lat": "51.1609634",
+    "lon": "-115.5598832"
+  },
+  {
+    "altName": "Spray River West",
+    "lat": "51.1609634",
+    "lon": "-115.5598832"
+  },
+  {
+    "altName": "Assiniboine Pass",
+    "lat": "50.9216023",
+    "lon": "-115.6052565"
+  },
+  {
+    "altName": "Valleyview",
+    "lat": "55.0666670",
+    "lon": "-117.2833330"
+  },
+  {
+    "altName": "Lake Minnewanka",
+    "lat": "51.2562171",
+    "lon": "-115.4609250"
+  },
+  {
+    "altName": "Whistling Valley",
+    "lat": "51.1094935",
+    "lon": "-115.9267027"
+  },
+  {
+    "altName": "Rockbound Lake",
+    "lat": "49.8816175",
+    "lon": "-92.5344168"
+  },
+  {
+    "altName": "Tunnel Mountain Drive",
+    "lat": "51.1794278",
+    "lon": "-115.5616815"
+  },
+  {
+    "altName": "Stoney Creek",
+    "lat": "43.2167526",
+    "lon": "-79.7567616"
+  },
+  {
+    "altName": "Ink Pots",
+    "lat": "51.2785717",
+    "lon": "-115.8235757"
+  },
+  {
+    "altName": "Grouse Lake",
+    "lat": "45.1289487",
+    "lon": "-78.9822725"
+  },
+  {
+    "altName": "Fatigue Creek",
+    "lat": "51.0727530",
+    "lon": "-115.6573383"
+  },
+  {
+    "altName": "Water Tower",
+    "lat": "53.8940040",
+    "lon": "-122.8311722"
+  },
+  {
+    "altName": "Spray River East",
+    "lat": "51.1393011",
+    "lon": "-115.5382048"
+  },
+  {
+    "altName": "Sulphur Mountain",
+    "lat": "51.1236232",
+    "lon": "-115.5550275"
+  },
+  {
+    "altName": "Cascade Ponds",
+    "lat": "51.2129414",
+    "lon": "-115.5316134"
+  },
+  {
+    "altName": "Banff Legacy Trail",
+    "lat": "51.1009409",
+    "lon": "-115.3614911"
+  },
+  {
+    "altName": "Marvel Pass",
+    "lat": "50.8425244",
+    "lon": "-115.5801915"
+  },
+  {
+    "altName": "Whistling Pass",
+    "lat": "49.6273323",
+    "lon": "-114.5088942"
+  },
+  {
+    "altName": "Middle Spray River",
+    "lat": "50.9917787",
+    "lon": "-115.4562732"
+  },
+  {
+    "altName": "Sulphur Mountain",
+    "lat": "51.1236232",
+    "lon": "-115.5550275"
+  },
+  {
+    "altName": "Peter's Creek",
+    "lat": "45.9666415",
+    "lon": "-66.7413223"
+  },
+  {
+    "altName": "Cascade Amphitheatre",
+    "lat": "51.2298772",
+    "lon": "-115.5845135"
+  },
+  {
+    "altName": "Marsh Loop",
+    "lat": "51.1726765",
+    "lon": "-115.5893024"
+  },
+  {
+    "altName": "Lake Minnewanka",
+    "lat": "51.2562171",
+    "lon": "-115.4609250"
+  },
+  {
+    "altName": "Cutline",
+    "lat": "50.7701616",
+    "lon": "-114.5523337"
+  },
+  {
+    "altName": "Lake Minnewanka",
+    "lat": "51.2562171",
+    "lon": "-115.4609250"
+  },
+  {
+    "altName": "Snowflake Lake",
+    "lat": "53.8385888",
+    "lon": "-125.9304846"
+  },
+  {
+    "altName": "Indianhead Creek",
+    "lat": "50.5267505",
+    "lon": "-103.6467878"
+  },
+  {
+    "altName": "Valleyview Dog",
+    "lat": "52.0570361",
+    "lon": "-122.1138541"
+  },
+  {
+    "altName": "Cascade Ponds",
+    "lat": "51.2129414",
+    "lon": "-115.5316134"
+  },
+  {
+    "altName": "Hoodoos Interpretive",
+    "lat": "51.1888787",
+    "lon": "-115.5224417"
+  },
+  {
+    "altName": "Spray River West",
+    "lat": "51.1609634",
+    "lon": "-115.5598832"
+  },
+  {
+    "altName": "Simpson Pass",
+    "lat": "51.0802462",
+    "lon": "-115.8310553"
+  },
+  {
+    "altName": "Cascade Amphitheatre",
+    "lat": "51.2298772",
+    "lon": "-115.5845135"
+  },
+  {
+    "altName": "Bryant Creek",
+    "lat": "52.5522565",
+    "lon": "-124.9835457"
+  },
+  {
+    "altName": "Hoodoos Interpretive",
+    "lat": "51.1888787",
+    "lon": "-115.5224417"
+  },
+  {
+    "altName": "Bryant Creek",
+    "lat": "52.5522565",
+    "lon": "-124.9835457"
+  },
+  {
+    "altName": "Og Pass",
+    "lat": "50.9495797",
+    "lon": "-115.6116423"
+  },
+  {
+    "altName": "Middle Springs",
+    "lat": "51.1677056",
+    "lon": "-115.5809326"
+  },
+  {
+    "altName": "Badger Pass",
+    "lat": "51.4109438",
+    "lon": "-115.8942680"
+  },
+  {
+    "altName": "Arnica Lake",
+    "lat": "52.7435191",
+    "lon": "-125.3332687"
+  },
+  {
+    "altName": "Sulphur Mountain",
+    "lat": "51.1236232",
+    "lon": "-115.5550275"
+  },
+  {
+    "altName": "Lake Minnewanka",
+    "lat": "51.2562171",
+    "lon": "-115.4609250"
+  },
+  {
+    "altName": "Rockbound Lake",
+    "lat": "49.8816175",
+    "lon": "-92.5344168"
+  },
+  {
+    "altName": "Cascade Valley",
+    "lat": "49.3762768",
+    "lon": "-121.2822226"
+  },
+  {
+    "altName": "Cascade Amphitheatre",
+    "lat": "51.2298772",
+    "lon": "-115.5845135"
+  },
+  {
+    "altName": "Redearth Pass",
+    "lat": "51.0857873",
+    "lon": "-115.8856988"
+  },
+  {
+    "altName": "Discovery",
+    "lat": "49.6608679",
+    "lon": "-112.7732153"
+  },
+  {
+    "altName": "Johnston Canyon",
+    "lat": "51.2536117",
+    "lon": "-115.8379548"
+  },
+  {
+    "altName": "Forty Mile Summit",
+    "lat": "51.3429279",
+    "lon": "-115.7326280"
+  },
+  {
+    "altName": "Red Deer River",
+    "lat": "51.5522664",
+    "lon": "-112.8942530"
+  },
+  {
+    "altName": "Upper Stoney",
+    "lat": "43.2137372",
+    "lon": "-79.7594020"
+  },
+  {
+    "altName": "Goat Creek",
+    "lat": "52.4700456",
+    "lon": "-120.2255279"
+  },
+  {
+    "altName": "Spray River West",
+    "lat": "51.1609634",
+    "lon": "-115.5598832"
+  },
+  {
+    "altName": "Marsh Boardwalk",
+    "lat": "44.4074165",
+    "lon": "-78.7717768"
+  },
+  {
+    "altName": "Sundance Pass",
+    "lat": "51.1099796",
+    "lon": "-115.5712803"
+  },
+  {
+    "altName": "Ink Pots",
+    "lat": "51.2785717",
+    "lon": "-115.8235757"
+  },
+  {
+    "altName": "Redearth Creek",
+    "lat": "56.5363415",
+    "lon": "-115.2474946"
+  },
+  {
+    "altName": "Redearth Creek",
+    "lat": "56.5363415",
+    "lon": "-115.2474946"
+  },
+  {
+    "altName": "Cascade Valley",
+    "lat": "49.3762768",
+    "lon": "-121.2822226"
+  },
+  {
+    "altName": "Marvel Lake",
+    "lat": "50.8776721",
+    "lon": "-115.5578273"
+  },
+  {
+    "altName": "Aylmer Pass",
+    "lat": "51.3175740",
+    "lon": "-115.4553513"
+  },
+  {
+    "altName": "Cascade Amphitheatre",
+    "lat": "51.2298772",
+    "lon": "-115.5845135"
+  },
+  {
+    "altName": "Bighorn Lake",
+    "lat": "61.1415580",
+    "lon": "-139.3791900"
+  },
+  {
+    "altName": "Forty Mile Creek",
+    "lat": "51.2096312",
+    "lon": "-115.5936318"
+  },
+  {
+    "altName": "Cascade Ponds",
+    "lat": "51.2129414",
+    "lon": "-115.5316134"
+  },
+  {
+    "altName": "Banff",
+    "lat": "51.1750760",
+    "lon": "-115.5720773"
+  },
+  {
+    "altName": "Redearth Creek",
+    "lat": "56.5363415",
+    "lon": "-115.2474946"
+  },
+  {
+    "altName": "Banff Avenue",
+    "lat": "51.1727998",
+    "lon": "-115.5712056"
+  },
+  {
+    "altName": "Cascade Valley",
+    "lat": "49.3762768",
+    "lon": "-121.2822226"
+  },
+  {
+    "altName": "Muleshoe",
+    "lat": "51.1797390",
+    "lon": "-115.7207079"
+  },
+  {
+    "altName": "Spray River East",
+    "lat": "51.1393011",
+    "lon": "-115.5382048"
+  },
+  {
+    "altName": "Cutline",
+    "lat": "50.7701616",
+    "lon": "-114.5523337"
+  },
+  {
+    "altName": "Bighorn Campground",
+    "lat": "51.7319929",
+    "lon": "-115.5359758"
+  },
+  {
+    "altName": "Discovery",
+    "lat": "49.6608679",
+    "lon": "-112.7732153"
+  },
+  {
+    "altName": "Tower 1",
+    "lat": "49.2709645",
+    "lon": "-123.2615771"
+  }
+]
